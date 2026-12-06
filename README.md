@@ -1,27 +1,19 @@
-# Library REST API with JWT & OAuth2 security
+# Library REST API
 
-A RESTful API for an e-library (authors, books, users, orders) built with Spring Boot and secured with JWT and OAuth2 using Keycloak. University group assignment (DAT152 Web Frameworks and Services, HVL, autumn 2025), built on a starter project from the course.
+Course project in DAT152 at HVL, autumn 2025, built on a starter project from the course. A REST API for a library with authors, books, users and orders, written in Java with Spring Boot and Spring Data JPA.
 
-## What I implemented
-- CRUD endpoints for authors, books, users and orders with Spring Data JPA, with HATEOAS links on responses
-- Endpoint security with Spring Security: JWT validation and **role-based access control** (`@PreAuthorize`, admin vs. user)
-- OAuth2 resource server setup against a Keycloak realm (realm and user imports included)
-- Integration tests for the book, order and user endpoints
+The repository has two versions of the API:
 
-## Tech
-Java 17 · Spring Boot · Spring Security · Spring Data JPA · Spring HATEOAS · jjwt · Keycloak · H2 · JUnit · Maven
+- `library-spring-ws-rest/` without security
+- `library-spring-ws-rest-security-oauth/` secured with JWT and OAuth2 through Keycloak, with different permissions for admins and regular users
 
-## Project structure
-| Folder | Contents |
-|---|---|
-| `library-spring-ws-rest/` | The REST API without security (task 1) |
-| `library-spring-ws-rest-security-oauth/` | Same API secured with JWT/OAuth2 through Keycloak, with role-based access |
+The original assignment text, including how to set up Keycloak, is in [ASSIGNMENT.md](ASSIGNMENT.md).
 
-## Running
+## Running it
+
+Start Keycloak as described in the assignment, then:
+
 ```bash
 cd library-spring-ws-rest-security-oauth
-# start Keycloak and import keycloak/imports/*.json first
-./mvnw spring-boot:run
+mvn spring-boot:run
 ```
-
-_Starter code and assignment by Tosin D. Oyetoyan (HVL). The original assignment text is in [ASSIGNMENT.md](ASSIGNMENT.md)._
