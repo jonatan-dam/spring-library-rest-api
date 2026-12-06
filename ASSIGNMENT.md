@@ -1,4 +1,4 @@
-# Oblig #2 – Web Frameworks and Services with JWT Token and OAuth2
+ASSIGNMENT.md# Oblig #2 – Web Frameworks and Services with JWT Token and OAuth2
 
 In this obligatory task, you will complete the implementation of the RESTful APIs for the eLibrary App and secure the endpoints.
 
